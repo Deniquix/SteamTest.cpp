@@ -1,0 +1,2 @@
+﻿  steam.cpp
+C:\Users\PICHAU\Desktop\Project1\steam.cpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'mysql.h': No such file or directory
